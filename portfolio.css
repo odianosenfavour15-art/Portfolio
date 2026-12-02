@@ -149,18 +149,15 @@ a{
 }
 
 .portfolio-card {
-    border: 1px solid #a8b7e6;
+    border: 1px solid #eee;
     border-radius: 15px;
     overflow: hidden;
     background:white;
+    transition: 0.3s;
 }
-
-.portfolio-image img{
-    transition: transform 0.3s ease;
-}
-
-.portfolio-image:hover img{
-    transform: scale(1.05);
+    
+.portfolio-card:hover {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
 
 .portfolio-image {
